@@ -15,11 +15,11 @@
             "id": 41881900,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T18:17:31Z",
-            "open_issues": 21985,
+            "last_commit": "2027-01-02T03:32:58Z",
+            "open_issues": 20659,
             "owner": "microsoft",
             "repo": "vscode",
-            "stars": 196047,
+            "stars": 194998,
             "topics": [
               "editor",
               "electron",
@@ -42,11 +42,11 @@
             "id": 41881900,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T18:17:31Z",
-            "open_issues": 21985,
+            "last_commit": "2027-01-02T03:32:58Z",
+            "open_issues": 20659,
             "owner": "microsoft",
             "repo": "vscode",
-            "stars": 196047,
+            "stars": 194998,
             "topics": [
               "editor",
               "electron",
@@ -79,11 +79,11 @@
                     "id": 26820798,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-29T20:23:25Z",
-                    "open_issues": 59,
+                    "last_commit": "2027-01-01T21:53:30Z",
+                    "open_issues": 71,
                     "owner": "avajs",
                     "repo": "ava",
-                    "stars": 20822,
+                    "stars": 20820,
                     "topics": [
                       "assert",
                       "async",
@@ -120,10 +120,10 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-12-01T13:57:04Z",
-                    "open_issues": 2,
+                    "open_issues": 1,
                     "owner": "xojs",
                     "repo": "xo",
-                    "stars": 7996,
+                    "stars": 7990,
                     "topics": [
                       "best-practices",
                       "code-style",
@@ -153,10 +153,10 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-06-03T17:47:39Z",
-                    "open_issues": 63,
+                    "open_issues": 69,
                     "owner": "prettier",
                     "repo": "prettier-vscode",
-                    "stars": 5522,
+                    "stars": 5518,
                     "topics": [
                       "formatter",
                       "typescript",
@@ -178,126 +178,10 @@
         }
       ],
       "title": "Lint and IntelliSense"
-    },
-    {
-      "description": null,
-      "items": [
-        {
-          "children": [],
-          "description": "shell script & Dockerfile & dotenv format",
-          "node_type": "item",
-          "repo_info": {
-            "archived": false,
-            "description": "the shellscript、Dockerfile、properties ...... format extension",
-            "homepage": null,
-            "id": 78123778,
-            "language": "Shell",
-            "license": "MIT",
-            "last_commit": "2026-12-02T09:11:56Z",
-            "open_issues": 78,
-            "owner": "foxundermoon",
-            "repo": "vs-shell-format",
-            "stars": 553,
-            "topics": [
-              "bash-format",
-              "dockerfile",
-              "dotenv",
-              "hosts",
-              "hostsfile",
-              "properties",
-              "shell-extension",
-              "shell-format",
-              "shfmt",
-              "vmoptions",
-              "vscode-extension",
-              "vscode-plugin"
-            ]
-          },
-          "title": "shell-format",
-          "first_seen": "2026-08-28T06:58:57.640Z"
-        }
-      ],
-      "title": "Formatting & Beautification"
-    },
-    {
-      "description": null,
-      "items": [
-        {
-          "children": [
-            {
-              "node_type": "item",
-              "title": "Essence",
-              "description": "essence-language/vscode-extension",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "Visual Studio Code Extension for Essence",
-                "homepage": null,
-                "id": 148616081,
-                "language": "JavaScript",
-                "license": "Unlicense",
-                "last_commit": "2026-07-20T15:16:25Z",
-                "open_issues": 0,
-                "owner": "essence-language",
-                "repo": "vscode-extension",
-                "stars": 4,
-                "topics": [
-                  "extension",
-                  "visual-studio-code"
-                ]
-              },
-              "first_seen": "2026-08-28T06:58:57.640Z"
-            }
-          ],
-          "description": "If you're feeling brave, there are at least two custom UIs for VS Code:",
-          "node_type": "group",
-          "title": "UI"
-        }
-      ],
-      "title": "Themes"
-    },
-    {
-      "description": null,
-      "items": [
-        {
-          "children": [
-            {
-              "node_type": "item",
-              "title": "Open in Code",
-              "description": "macOS Finder toolbar app to open current folder in Visual Studio Code",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "📂 macOS Finder toolbar app to open current folder in Visual Studio Code",
-                "homepage": null,
-                "id": 62972865,
-                "language": "Swift",
-                "license": "MIT",
-                "last_commit": "2026-07-16T17:52:33Z",
-                "open_issues": 2,
-                "owner": "sozercan",
-                "repo": "OpenInCode",
-                "stars": 920,
-                "topics": [
-                  "finder-toolbar",
-                  "macos",
-                  "visual-studio-code",
-                  "vscode"
-                ]
-              },
-              "first_seen": "2026-08-28T06:58:57.640Z"
-            }
-          ],
-          "description": null,
-          "node_type": "group",
-          "title": "Tools"
-        }
-      ],
-      "title": "Resources for extension developers"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T18:21:39.301Z",
+    "last_updated": "2027-01-02T03:33:49.632Z",
     "original_repository_info": {
       "archived": false,
       "description": "🎨 A curated list of delightful VS Code packages and resources.",
@@ -305,11 +189,11 @@
       "id": 51270739,
       "language": "JavaScript",
       "license": "CC0-1.0",
-      "last_commit": "2026-06-21T09:36:55Z",
-      "open_issues": 99,
+      "last_commit": "2027-01-01T10:17:18Z",
+      "open_issues": 3,
       "owner": "viatsko",
       "repo": "awesome-vscode",
-      "stars": 29288,
+      "stars": 29330,
       "topics": [
         "awesome",
         "awesome-list",
@@ -324,7 +208,7 @@
         "vscode-theme"
       ]
     },
-    "original_repository_sha": "9c3bf848287d3967a744e7c057ea49ec9e89b396",
+    "original_repository_sha": "ec7cac6eb4ce3e626ee5c587c6dcbc27390d88b1",
     "enhanced_repository": "enhansome/enhansome-vscode",
     "enhanced_repository_description": null,
     "title": "Awesome Official with stars"
